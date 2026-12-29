@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaay Wakhma</title>
+
+<style>
+body {
+  background: #17131d;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px 15px;
+}
+h1 { color: #d9a7c7; }
+textarea {
+  width: 90%;
+  height: 150px;
+  border-radius: 12px;
+  padding: 12px;
+}
+button {
+  background: #d9a7c7;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 20px;
+  margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+<h1>Kaay Wakhma 🖤</h1>
+<p>Un espace libre pour libérer ta parole.</p>
+
+<textarea id="confession"
+placeholder="Raconte-nous ton secret..."></textarea>
+
+<br>
+<button onclick="envoyer()">Envoyer ma confession</button>
+
+<p id="message"></p>
+
+<script>
+function envoyer() {
+  const texte = document.getElementById("confession").value.trim();
+
+  if (!texte) {
+    document.getElementById("message").textContent =
+      "Écris d'abord ta confession.";
+    return;
+  }
+
+  document.getElementById("message").textContent =
+    "Merci pour ta confiance 🖤 (démo)";
+}
+</script>
+</body>
+</html>
